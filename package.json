@@ -1,0 +1,23 @@
+{
+  "name": "fitness-ai-voice-app",
+  "version": "1.0.0",
+  "description": "Fitness AI coach app with real-time two-way voice conversation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "keywords": [
+    "fitness",
+    "ai",
+    "voice",
+    "realtime"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}

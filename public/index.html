@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitVoice AI Coach</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>🏋️ FitVoice AI Coach</h1>
+      <p class="subtitle">Real-time two-way voice fitness coaching</p>
+
+      <div class="controls">
+        <button id="startBtn">Start Voice Session</button>
+        <button id="stopBtn" disabled>Stop Session</button>
+      </div>
+
+      <div class="status-grid">
+        <div>
+          <h2>Status</h2>
+          <p id="status">Idle</p>
+        </div>
+        <div>
+          <h2>Transcript</h2>
+          <div id="transcript" class="transcript"></div>
+        </div>
+      </div>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
